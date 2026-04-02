@@ -42,6 +42,11 @@ However, through tolerance stack-up analysis, I realized this creates an **overc
 
 ## Overview
 
+### Interactive 3D Model
+Click the image for a 3D Model preview 🙂
+
+<a href="https://skfb.ly/pIoKF" target="_blank"><img width="464" height="411" alt="image" src="https://github.com/user-attachments/assets/9fd1ff34-04d6-4b43-b4d7-e7247bd1bcf5" /><a/>
+
 To **eliminate the bending stresses** caused by the overconstrain of the initial design, I added an adjustable support to accommodate a **3-point mounting strategy**. The area being machined is rigidly located in by a precision V-block. The overhanging journal is supported by an **adjustable, threaded support**. To account for thread runout and ensure perfect seating, I designed the support with a **spherical contact pad**, 
 guaranteeing a true single-point contact against the cylindrical workpiece. I also added a **locking jam-nut** to prevent the support from backing out under machining vibrations.
 
